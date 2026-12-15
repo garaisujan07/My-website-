@@ -27,8 +27,17 @@ img{
 }
 h1{
   font-size:38px;
-  text-shadow:0 0 15px #00ff00;
   margin:20px 0 5px 0;
+  animation: chamak 1.5s infinite, hilna 2s infinite;
+}
+@keyframes chamak{
+  0%{ color:#00ff00; text-shadow:0 0 10px #00ff00; }
+  50%{ color:white; text-shadow:0 0 30px #00ff00, 0 0 50px #00ff00; }
+  100%{ color:#00ff00; text-shadow:0 0 10px #00ff00; }
+}
+@keyframes hilna{
+  0%,100%{ transform:translateY(0); }
+  50%{ transform:translateY(-8px); }
 }
 p{
   font-size:20px;
@@ -75,6 +84,22 @@ p{
   margin:0;
   border-radius:0;
 }
+.gallery{
+  display:flex;
+  justify-content:center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin:20px auto;
+  max-width:350px;
+}
+.gallery img{
+  width:105px;
+  height:105px;
+  border-radius:10px;
+  margin:0;
+  border:2px solid #00ff00;
+  box-shadow:0 0 10px #00ff00;
+}
 </style>
 </head>
 <body>
@@ -89,6 +114,13 @@ p{
 <p>💻 Dream Big</p>
 <p>🔥 Work Hard</p>
 <p>🚀 Never Give Up</p>
+</div>
+
+<h2 style="color:white;">📸 My Gallery</h2>
+<div class="gallery">
+<img src="myphoto2.jpg">
+<img src="myphoto3.jpg">
+<img src="myphoto4.jpg">
 </div>
 
 <a class="btn" href="https://instagram.com/sujan__trader">
