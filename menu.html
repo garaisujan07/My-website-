@@ -1,76 +1,83 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>My Menu - Chef Sujan</title>
+<title>Menu - TASTE OF VADODARA</title>
+<link rel="stylesheet" href="style.css">
 <style>
-body{
-  margin:0;
-  padding:20px;
-  text-align:center;
-  font-family:monospace;
-  color:white;
-  background: linear-gradient(#000428, #004e92, #000428);
+.menu-page { padding: 40px 20px; text-align: center; }
+.menu-page h1 { font-size: 2.5rem; margin-bottom: 30px; }
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1000px;
+  margin: 0 auto;
 }
-h1{ font-size:32px; text-shadow:0 0 15px #00bfff; }
-p{ color:#aee2ff; }
-.item{
-  max-width:350px;
-  margin:20px auto;
-  padding:12px;
-  border:1px solid #00bfff;
-  border-radius:15px;
-  background:rgba(0,0,0,0.6);
-  box-shadow:0 0 20px #00bfff;
+.menu-card {
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
 }
-.item img{
-  width:100%;
-  height:220px;
-  object-fit:cover;
-  border-radius:12px;
-  border:2px solid #00bfff;
+.menu-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
 }
-.item p{
-  font-size:24px;
-  color:white;
-  margin:12px 0 5px;
-  font-weight:bold;
+.menu-card h3 {
+  padding: 15px;
+  font-size: 1.3rem;
 }
-.back{
-  display:block;
-  max-width:350px;
-  margin:25px auto;
-  background:#00bfff;
-  color:black;
-  padding:14px;
-  font-size:20px;
-  font-weight:bold;
-  border-radius:12px;
-  text-decoration:none;
+.back-btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 25px;
+  background: #ff6b35;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 25px;
+  font-weight: bold;
 }
 </style>
 </head>
 <body>
 
-<h1>🍽️ MY MENU 🍽️</h1>
-<p>Chef Sujan Special</p>
+<header>
+<nav>
+<a href="index.html" class="logo">TASTE OF VADODARA</a>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="index.html#about">About</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
 
-<div class="item">
-<img src="menu1.jpg">
-<p>Chicken Curry</p>
+<section class="menu-page">
+<h1>Our Menu</h1>
+<div class="menu-grid">
+
+<div class="menu-card">
+<img src="menu1.jpg" alt="Chinese Bhel">
+<h3>Chinese Bhel</h3>
 </div>
 
-<div class="item">
-<img src="menu2.jpg">
-<p>Paneer Masala</p>
+<div class="menu-card">
+<img src="menu2.jpg" alt="Pesto Burrata">
+<h3>Pesto Burrata</h3>
 </div>
 
-<div class="item">
-<img src="menu3.jpg">
-<p>Veg Biryani</p>
+<div class="menu-card">
+<img src="menu3.jpg" alt="Saute Vegetable">
+<h3>Saute Vegetable</h3>
 </div>
 
-<a class="back" href="index.html">⬅️ Wapas Jao</a>
+</div>
+<a href="index.html" class="back-btn">Back to Home</a>
+</section>
 
 </body>
 </html>
