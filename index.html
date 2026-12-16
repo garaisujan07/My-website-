@@ -1,75 +1,72 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chef Sujan</title>
+<title>TASTE OF VADODARA</title>
+<link rel="stylesheet" href="style.css">
 <style>
-body{
-  background: linear-gradient(#000428, #004e92);
-  color:white;
-  text-align:center;
-  font-family: monospace;
-  padding:20px;
-  margin:0;
-}
-h1{
-  font-size:32px;
-  text-shadow:0 0 15px #00bfff;
-}
-h2{
-  color:#00bfff;
-}
-img{
-  width:150px;
-  height:150px;
-  object-fit:cover;
-  border-radius:50%;
-  border:3px solid #00bfff;
-  box-shadow:0 0 20px #00bfff;
-}
-.box{
-  border:1px solid #00bfff;
-  max-width:350px;
-  margin:20px auto;
-  padding:15px;
-  border-radius:15px;
-  background: rgba(255,255,255,0.1);
-}
-button{
-  background:#00bfff;
-  color:white;
-  border:none;
-  padding:12px 25px;
-  font-size:18px;
-  border-radius:20px;
-}
-a{ color:white; text-decoration:none; }
+* { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+header { background:#fff; padding:15px 20px; box-shadow:0 2px 10px rgba(0,0,0,0.1); position:sticky; top:0; }
+nav { display:flex; justify-content:space-between; align-items:center; max-width:1100px; margin:0 auto; }
+.logo { font-weight:bold; font-size:22px; color:#ff6b35; text-decoration:none; }
+.nav-links { display:flex; list-style:none; gap:20px; }
+.nav-links a { text-decoration:none; color:#333; font-weight:bold; }
+.hero { text-align:center; padding:80px 20px; background:#fff5ef; }
+.hero h1 { font-size:45px; margin-bottom:15px; }
+.hero p { font-size:18px; color:#555; margin-bottom:25px; }
+.btn { display:inline-block; padding:14px 30px; background:#ff6b35; color:#fff; text-decoration:none; border-radius:30px; font-weight:bold; }
+.section { padding:50px 20px; text-align:center; max-width:1000px; margin:0 auto; }
+.section h2 { font-size:32px; margin-bottom:20px; }
+.section p { color:#555; font-size:17px; line-height:1.6; }
+.social { text-align:center; padding:40px 20px; background:#fff; }
+.social-btn { display:inline-block; margin:10px; padding:14px 28px; color:#fff; text-decoration:none; border-radius:30px; font-weight:bold; font-size:18px; }
+.insta { background:#E1306C; }
+.wa { background:#25D366; }
+footer { background:#222; color:#fff; text-align:center; padding:20px; }
 </style>
 </head>
 <body>
 
-<h1>👨‍🍳 CHEF SUJAN 👨‍🍳</h1>
-<p>Welcome To My Website</p>
+<header>
+<nav>
+<a href="index.html" class="logo">TASTE OF VADODARA</a>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
 
-<img src="myphoto2.jpg.png">
+<section class="hero">
+<h1>TASTE OF VADODARA</h1>
+<p>Authentic taste, fresh ingredients, made with love.</p>
+<a href="menu.html" class="btn">View Menu</a>
+</section>
 
-<div class="box">
-<h2>About Me</h2>
-<p>Main Sujan Garai hu, Khana banana mera passion hai!</p>
+<section class="section" id="about">
+<h2>About Us</h2>
+<p>Welcome to Taste of Vadodara! We serve delicious Chinese Bhel, Pesto Burrata, Saute Vegetable and many more tasty dishes. Fresh, hygienic and full of flavour.</p>
+</section>
+
+<section class="section" id="contact">
+<h2>Contact Us</h2>
+<p>Vadodara, Gujarat<br>Phone / WhatsApp: 8391849252<br>Instagram: @sujan__trader</p>
+</section>
+
+<!-- Social Links -->
+<div class="social">
+<h2 style="margin-bottom:15px;">Follow Us</h2>
+<a href="https://instagram.com/sujan__trader" target="_blank" class="social-btn insta">📸 Instagram</a>
+<a href="https://wa.me/918391849252" target="_blank" class="social-btn wa">💬 WhatsApp</a>
+<p style="margin-top:15px; color:#555;">@sujan__trader | 8391849252</p>
 </div>
 
-<div class="box">
-<h2>🍽️ My Menu</h2>
-<p>Menu dekhne ke liye meri photo pe click karo</p>
-<a href="menu.html"><button>Menu Dekho</button></a>
-</div>
-
-<div class="box">
-<h2>📞 Contact</h2>
-<p>Call / WhatsApp karo order ke liye</p>
-</div>
-
-<p>© Chef Sujan 2026</p>
+<footer>
+<p>© 2026 TASTE OF VADODARA. All rights reserved.</p>
+</footer>
 
 </body>
 </html>
