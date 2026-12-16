@@ -3,69 +3,98 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>TASTE OF VADODARA</title>
-<link rel="stylesheet" href="style.css">
+<title>Chef Sujan - Taste of Vadodara</title>
 <style>
 * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
-header { background:#fff; padding:15px 20px; box-shadow:0 2px 10px rgba(0,0,0,0.1); position:sticky; top:0; }
-nav { display:flex; justify-content:space-between; align-items:center; max-width:1100px; margin:0 auto; }
-.logo { font-weight:bold; font-size:22px; color:#ff6b35; text-decoration:none; }
-.nav-links { display:flex; list-style:none; gap:20px; }
-.nav-links a { text-decoration:none; color:#333; font-weight:bold; }
-.hero { text-align:center; padding:80px 20px; background:#fff5ef; }
-.hero h1 { font-size:45px; margin-bottom:15px; }
-.hero p { font-size:18px; color:#555; margin-bottom:25px; }
-.btn { display:inline-block; padding:14px 30px; background:#ff6b35; color:#fff; text-decoration:none; border-radius:30px; font-weight:bold; }
+body { background:#0a1a3a; color:#fff; }
+header { padding:18px 20px; display:flex; justify-content:space-between; align-items:center; max-width:1100px; margin:0 auto; }
+.logo { font-size:22px; font-weight:bold; color:#fff; text-decoration:none; }
+.logo span { color:#ff6b35; }
+nav a { color:#fff; text-decoration:none; margin-left:22px; font-weight:bold; }
+nav a.active { color:#ff6b35; }
+.hero { text-align:center; padding:70px 20px 50px 20px; }
+.hero h1 { font-size:52px; line-height:1.1; margin-bottom:20px; }
+.hero h1 span { color:#ff6b35; font-style:italic; }
+.hero p { color:#cbd5e1; font-size:17px; max-width:700px; margin:0 auto 30px auto; line-height:1.6; }
+.btn { display:inline-block; padding:14px 32px; background:#ff6b35; color:#fff; text-decoration:none; border-radius:30px; font-weight:bold; font-size:17px; }
+.btn-outline { display:inline-block; padding:14px 32px; border:1px solid #fff; color:#fff; text-decoration:none; border-radius:30px; font-weight:bold; font-size:17px; margin-left:12px; }
 .section { padding:50px 20px; text-align:center; max-width:1000px; margin:0 auto; }
-.section h2 { font-size:32px; margin-bottom:20px; }
-.section p { color:#555; font-size:17px; line-height:1.6; }
-.social { text-align:center; padding:40px 20px; background:#fff; }
-.social-btn { display:inline-block; margin:10px; padding:14px 28px; color:#fff; text-decoration:none; border-radius:30px; font-weight:bold; font-size:18px; }
-.insta { background:#E1306C; }
-.wa { background:#25D366; }
-footer { background:#222; color:#fff; text-align:center; padding:20px; }
+.section h2 { font-size:36px; margin-bottom:18px; }
+.section h2 span { color:#ff6b35; }
+.section p { color:#cbd5e1; font-size:16px; line-height:1.7; max-width:800px; margin:0 auto; }
+.contact-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:20px; margin-top:30px; }
+.card { background:#132a5e; padding:25px 15px; border-radius:15px; }
+.card .icon { font-size:30px; margin-bottom:10px; }
+.card h3 { margin-bottom:8px; }
+.card p { font-size:15px; }
+.social-icons { text-align:center; margin:30px 0 10px 0; }
+.social-icons a { display:inline-block; margin:0 10px; width:55px; height:55px; line-height:55px; font-size:28px; text-decoration:none; border-radius:50%; color:#fff; }
+.insta-icon { background:#E1306C; box-shadow:0 0 15px #E1306C; }
+.wa-icon { background:#25D366; box-shadow:0 0 15px #25D366; }
+footer { text-align:center; padding:20px; color:#94a3b8; font-size:14px; }
 </style>
 </head>
 <body>
 
 <header>
+<a href="index.html" class="logo">Chef <span>Sujan</span></a>
 <nav>
-<a href="index.html" class="logo">TASTE OF VADODARA</a>
-<ul class="nav-links">
-<li><a href="index.html">Home</a></li>
-<li><a href="menu.html">Menu</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#contact">Contact</a></li>
-</ul>
+<a href="index.html" class="active">Home</a>
+<a href="menu.html">Menu</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
 </nav>
 </header>
 
 <section class="hero">
-<h1>TASTE OF VADODARA</h1>
-<p>Authentic taste, fresh ingredients, made with love.</p>
-<a href="menu.html" class="btn">View Menu</a>
+<h1>A symphony of<br><span>flavours,</span> crafted<br>with passion.</h1>
+<p>Welcome to Chef Sujan's kitchen, where every dish tells a story. From authentic Indian classics to global favourites, experience food made with love and the finest ingredients.</p>
+<a href="menu.html" class="btn">Explore Menu →</a>
+<a href="#about" class="btn-outline">Our Story</a>
 </section>
 
 <section class="section" id="about">
-<h2>About Us</h2>
-<p>Welcome to Taste of Vadodara! We serve delicious Chinese Bhel, Pesto Burrata, Saute Vegetable and many more tasty dishes. Fresh, hygienic and full of flavour.</p>
+<h2>About <span>Us</span></h2>
+<p>Welcome to Taste of Vadodara! We serve delicious Chinese Bhel, Pesto Burrata, Saute Vegetable and many more tasty dishes. Fresh, hygienic and full of flavour. Every dish is made with love by Chef Sujan.</p>
 </section>
 
 <section class="section" id="contact">
-<h2>Contact Us</h2>
-<p>Vadodara, Gujarat<br>Phone / WhatsApp: 8391849252<br>Instagram: @sujan__trader</p>
+<h2>Contact <span>Us</span></h2>
+<p>We'd love to hear from you! Reach out for orders, catering, or just to say hello.</p>
+
+<div class="contact-grid">
+<div class="card">
+<div class="icon">📞</div>
+<h3>Phone</h3>
+<p>8391849252</p>
+</div>
+<div class="card">
+<div class="icon">💬</div>
+<h3>WhatsApp</h3>
+<p>Chat with us</p>
+</div>
+<div class="card">
+<div class="icon">📸</div>
+<h3>Instagram</h3>
+<p>@sujan__trader</p>
+</div>
+<div class="card">
+<div class="icon">✉️</div>
+<h3>Email</h3>
+<p>hello@chefsujan.com</p>
+</div>
+</div>
 </section>
 
-<!-- Social Links -->
-<div class="social">
-<h2 style="margin-bottom:15px;">Follow Us</h2>
-<a href="https://instagram.com/sujan__trader" target="_blank" class="social-btn insta">📸 Instagram</a>
-<a href="https://wa.me/918391849252" target="_blank" class="social-btn wa">💬 WhatsApp</a>
-<p style="margin-top:15px; color:#555;">@sujan__trader | 8391849252</p>
+<!-- Instagram + WhatsApp Icon -->
+<div class="social-icons">
+<a href="https://instagram.com/sujan__trader" target="_blank" class="insta-icon">📸</a>
+<a href="https://wa.me/918391849252" target="_blank" class="wa-icon">💬</a>
 </div>
+<p style="text-align:center; color:#cbd5e1; margin-bottom:30px;">@sujan__trader | 8391849252</p>
 
 <footer>
-<p>© 2026 TASTE OF VADODARA. All rights reserved.</p>
+<p>© 2026 Chef Sujan - Taste of Vadodara. All rights reserved.</p>
 </footer>
 
 </body>
